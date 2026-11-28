@@ -56,13 +56,48 @@ En este sprint, se definieron roles de liderazgo y colaboración para las difere
 ## 5.2.4.6. Services Documentation Evidence for Sprint Review
 
 
-Durante el sprint se desarrollo del Front End, se dirigio a la solución de la deuda tecnica encontrada en el sprint 2, y se implementaron nuevas views para los bounded Community, Analytics y Commercial.
+Durante el Sprint 4 se completaron los RESTful Web Services con los bounded contexts de Commercial y Analytics, y la documentación OpenAPI generada con springdoc quedó publicada junto con el Back End desplegado en Azure Container Apps. La documentación puede consultarse en Swagger UI, donde cada endpoint puede ejecutarse con datos de muestra.
 
-Se hace observacion que se sigue usando Mocks para la representacion de
-informacion de los servicios Back End. Debido a que el desarrollo de los endpoints REST del Back End siguen en proceso de implementacion, y se espera que para el siguiente sprint se pueda integrar los servicios del Back End al Front End.
+Swagger UI desplegado: https://cultivatech-backend.salmonsand-1033f96b.mexicocentral.azurecontainerapps.io/swagger-ui/index.html
 
-Asimismo, se comenzo el desarrollo del Back End, implementando los endpoints REST de los bounded contexts de Profile, Inventory, Notification, IAM, Community y Monitoring. Implementando buenas practicas de Clean Architecture y Domain Driven Design para la implementacion de los bounded contexts.
+Repositorio de Web Services: https://github.com/OpenSource-GreenDream/CultivaTech-BackEnd.git
 
-A continuación se presentan los endpoints desarrollados durante el sprint 3, junto con sus respectivas evidencias de documentación.
+Seguridad de los endpoints. El Back End usa autenticación con JWT. Los endpoints POST /api/v1/authentication/sign-up, POST /api/v1/authentication/sign-in y GET /api/v1/roles son públicos, igual que Swagger UI. Los endpoints GET /api/v1/users, POST /api/v1/roles y sus variantes requieren el rol ADMIN. El resto de endpoints requiere un token válido en el encabezado Authorization: Bearer <accessToken>. En Swagger UI el token se registra con el botón Authorize.
 
-- IAM
+
+A continuación se presentan los endpoints desarrollados durante el sprint 4, junto con sus respectivas evidencias de documentación.
+
+- Authentication
+
+| Method | Path | Success | Declared errors |
+|---|---|---------|-----------------|
+| POST | `/api/v1/authentication/sign-up` | 201     | 400, 409        |
+| POST | `/api/v1/authentication/sign-in` | 200     | -               |
+
+- Analytics
+
+| Method  | Path | Success | Declared errors |
+|---------|---|---------|-----------------|
+| POST    | `/api/v1/devices/{deviceId}/reports` | 201     | 400, 404        |
+| GET     | `/api/v1/devices/{deviceId}/reports` | 200     | 404             |
+| GET     | `/api/v1/devices/{deviceId}/statistics` | 200     | 400             |
+| POST    | `/api/v1/harvest-records` | 201     | 400, 404        |
+| GET     | `/api/v1/fields/{fieldId}/harvest-records` | 200     | 404             |
+| POST    | `/api/v1/fields/{fieldId}/harvest-projections` | 201     | 400,404         |
+| GET     | `/api/v1/fields/{fieldId}/harvest-projections` | 200     | 404             |
+| POST    | `/api/v1/fields/{fieldId}/harvest-simulations` | 200     | 400,404         |
+
+- Commercial
+
+| Method | Path | Success | Declared errors |
+|--------|---|---------|-------------|
+| GET    | `/api/v1/products` | 200     | -           |
+| GET    | `/api/v1/products/{id}` | 200     | 404         |
+| GET    | `/api/v1/products/{id}/producer` | 200     | 404         |
+| POST   | `/api/v1/products` | 201     | 400         |
+| PUT    | `/api/v1/products/{id}` | 200     | 400,404     |
+| DELETE   | `/api/v1/products/{id}` | 204     | 404         |
+| GET    | `/api/v1/orders` | 200     | -           |
+| GET   | `/api/v1/orders/{id}` | 200     | 404         |
+| POST   | `/api/v1/orders` | 201     | 400,404         |
+| PATCH    | `/api/v1/orders/{id}/status` | 200     | 400         |
