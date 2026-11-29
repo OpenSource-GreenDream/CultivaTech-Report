@@ -33,7 +33,7 @@ Durante el Sprint 4 se consolidó la integración final de los módulos de Culti
 
 El objetivo principal de este Sprint es completar los servicios del Back End con los bounded contexts de Commercial (catálogo y pedidos) y Analytics (reportes, registros de cosecha y proyecciones), lograr la compatibilidad del Front End con los servicios reales del Back End y desplegar la solución completa en Microsoft Azure. Con ello, los agricultores pueden consultar indicadores y proyecciones de cosecha, los clientes pueden revisar el catálogo y realizar pedidos, y todos los usuarios acceden a CultivaTech desde una URL pública, sin instalaciones locales. A continuación se presenta el tablero del Sprint y la tabla de User Stories y tareas asignadas a cada integrante.
 
-<img src="assets/chapter-05/sprint04-backlog.png" alt="cap5" style="height: 500px !important; width: 700px !important;">
+![screenshot](assets/chapter-05/sprint04-backlog.png)
 
 | User Story ID | User Story Title                       | Work-item / Task ID | Task Title | Estimation (Hours) | Assigned to                      | Status |
 | :--- |:---------------------------------------| :--- | :--- |:------------------:|:---------------------------------|:-------|
@@ -216,6 +216,34 @@ Para cada segmento objetivo se definieron los elementos a incluir en la sesión 
 1. Buenos días/tardes, gracias por su tiempo. Desarrollamos CultivaTech, una web que conecta a productores agrícolas con compradores. ¿Nos autoriza a grabar la sesión con fines académicos?
 2. ¿Podría decirnos su nombre completo, su edad y el distrito donde reside?
 
+### Segmento 1: Agricultores
+
+**Preguntas de tarea:**
+
+1. ¿A qué cultivos se dedica y cómo controla hoy el estado de su terreno?
+2. Al ver la pantalla principal, ¿qué comprende que puede hacer aquí?
+3. Al registrarse e iniciar sesión, ¿qué pasos le resultaron claros y cuáles le generaron dudas?
+4. Al registrar su perfil y un lote, ¿qué información le pidió el sistema y cuál le resultó difícil de completar?
+5. En la sección de monitoreo, ¿cómo interpreta los valores de humedad y temperatura que se muestran para su lote?
+6. Al configurar los umbrales de humedad y temperatura, ¿entendió para qué sirven y qué valores colocaría?
+7. Al revisar las notificaciones, ¿le quedó claro qué alerta recibió y qué debía hacer?
+8. Al consultar los indicadores y la proyección de cosecha, ¿qué información le resultó útil para planificar su siembra y cuál faltó?
+9. Al registrar un insumo o actualizar su stock, ¿cómo fue la experiencia y qué mejoraría?
+10. ¿Qué textos, íconos o botones le generaron dudas o le parecieron difíciles de entender?
+11. ¿Cómo fue su experiencia al moverse entre secciones y regresar a vistas anteriores?
+12. ¿Qué tan fácil le resultó usar la aplicación desde su celular o computadora, y qué ayuda (guías, ejemplos, mensajes) necesitaría para usarla sin temor a equivocarse?
+13. ¿Qué elementos le darían más confianza en que los datos de sus sensores son reales y confiables?
+14. ¿Qué funcionalidad agregaría para facilitar el cuidado de sus cultivos y por qué?
+
+**User flows a validar:**
+
+- Registro e inicio de sesión del agricultor.
+- Creación del perfil y registro de un lote.
+- Consulta del monitoreo de sensores por zona y configuración de umbrales de alerta.
+- Consulta de notificaciones y alertas.
+- Consulta de indicadores agrícolas y proyección de cosecha.
+- Registro y actualización de stock de insumos.
+
 ### Segmento 3: Clientes B2B
 
 **Preguntas de tarea:**
@@ -244,6 +272,22 @@ Para cada segmento objetivo se definieron los elementos a incluir en la sesión 
 \newpage
 
 ## 5.3.2. Registro de Entrevistas.
+
+* **Segmento 1: Agricultores**
+
+    * **Entrevista 1:**
+
+        * **Nombres:** Jairo Mathias
+        * **Apellidos:** Santiago Atanacio
+        * **Edad:** 20
+        * **Distrito:** Miraflores, Lima
+        * **Screenshot:**
+          ![screenshot](assets/chapter-05/53.customer-interview1-1.png)
+        * **Video URL:** [https://upcedupe-my.sharepoint.com/:f:/g/personal/u202418405_upc_edu_pe/IgAE1h9M3LtJS5Gcd5CuAFUZATo9czMERWTdpNH0-yM6KGM?tdid=5ba91765-c696-4a5c-92c8-20f8691c585d](https://upcedupe-my.sharepoint.com/:f:/g/personal/u202418405_upc_edu_pe/IgAE1h9M3LtJS5Gcd5CuAFUZATo9czMERWTdpNH0-yM6KGM?tdid=5ba91765-c696-4a5c-92c8-20f8691c585d)
+        * **Timing:**
+        * **Resumen:**
+            * El entrevistado se dedica a los frutales y cultivos de campaña, que requieren bastante inversión de agua y abono. Hoy controla el estado de su terreno por experiencia, tocando la tierra para evaluar la humedad y observando las hojas, ya que enviar muestras al laboratorio le resulta costoso, por lo que suele notar los problemas cuando la planta ya se está perdiendo. Comprendió la pantalla principal como un espacio para controlar dispositivos, registros de cultivos y alertas recientes. Consideró claros el inicio de sesión, el registro del perfil y del lote, la interpretación de los valores de humedad y temperatura, la configuración de umbrales, las notificaciones y los indicadores de cosecha, y destacó la opción de cambiar el idioma a español. En el registro de insumos le pareció completo y sencillo el formulario, y solo tuvo una duda inicial con el campo de la URL de la imagen, que resolvió gracias al ejemplo mostrado. Valoró la navegación mediante el menú lateral, así como los ejemplos y mensajes de ayuda, y manifestó que usaría la aplicación. No consideró que hiciera falta algo adicional para confiar en los datos de los sensores, y como mejora propuso ver el estado de sus cultivos en tiempo real, por ejemplo con actualizaciones cada hora.
+
 
 * **Segmento 3: Clientes B2B**
 
