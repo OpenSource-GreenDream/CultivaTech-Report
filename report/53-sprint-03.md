@@ -282,3 +282,59 @@ Se procede a configurar el archivo *application.properties* del proyecto Back En
 ![evidence](assets/chapter-05/sprint03-collab.png){width=400px}
 
 \newpage
+## 5.3. Validation Interviews.
+
+En esta sección se registran y explican las actividades de entrevistas de validación realizadas durante el proyecto. Las sesiones de validación consisten en entrevistas a usuarios de los segmentos objetivo que interactúan con la aplicación web de CultivaTech, manifestando sus observaciones y apreciaciones sobre las tareas asignadas.
+
+## 5.3.1. Diseño de Entrevistas.
+
+Para cada segmento objetivo se definieron los elementos a incluir en la sesión de validación, los cuales comprenden la aplicación web. A continuación se detallan las preguntas de introducción comunes a los tres segmentos y las preguntas de tarea correspondientes a cada uno de ellos.
+
+### Preguntas de introducción (aplicables a los tres segmentos)
+
+1. Buenos días/tardes, gracias por su tiempo. Desarrollamos CultivaTech, una web que conecta a productores agrícolas con compradores. ¿Nos autoriza a grabar la sesión con fines académicos?
+2. ¿Podría decirnos su nombre completo, su edad y el distrito donde reside?
+
+### Segmento 3: Clientes B2B
+
+**Preguntas de tarea:**
+
+1. ¿A qué se dedica y qué productos agrícolas compra para su trabajo?
+2. ¿Cómo elige a sus proveedores y qué dificultades tiene para conocer la procedencia de lo que compra?
+3. Al ver esta pantalla principal, ¿qué comprende que puede hacer aquí?
+4. ¿Cómo describiría la organización del catálogo y cómo encontró un producto?
+5. Al revisar el detalle de un field o producto, ¿qué información de procedencia, trato o impacto ambiental le resultó útil y cuál faltó?
+6. ¿De qué manera las calificaciones y comentarios de otros compradores influirían en su decisión de compra?
+7. Al publicar un comentario o calificación, ¿cómo fue la experiencia y qué mejoraría?
+8. ¿Qué filtros o formas de búsqueda necesitaría para encontrar productos más rápido?
+9. ¿Qué textos, etiquetas o botones le generaron dudas?
+10. ¿Cómo fue su experiencia al moverse entre secciones y regresar a vistas anteriores?
+11. ¿Qué elementos le darían más confianza en que la información mostrada es real y verificable?
+12. ¿Qué funcionalidad agregaría para facilitar su proceso de compra y por qué?
+
+**User flows a validar:**
+
+- Registro e inicio de sesión del cliente.
+- Exploración del catálogo y búsqueda de productos.
+- Revisión del detalle de un producto y su información de procedencia.
+- Visualización de calificaciones y comentarios de otros compradores.
+- Publicación de un comentario o calificación.
+
+\newpage
+
+## 5.3.2. Registro de Entrevistas.
+
+* **Segmento 3: Clientes B2B**
+
+    * **Entrevista 1:**
+
+        * **Nombres:** Carlos Alonso
+        * **Apellidos:** Vargas Gamarra
+        * **Edad:** 29
+        * **Distrito:** Rimac, Lima
+        * **Screenshot:**
+          ![screenshot](assets/chapter-05/53.customer-interview1.png)
+        * **Video URL:** [https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231c995_upc_edu_pe/IQDWegcI9g8gSZa-lxSRYmnIAfypTsW9RLMeH_BkM4uZN00?e=72vb52](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231c995_upc_edu_pe/IQDWegcI9g8gSZa-lxSRYmnIAfypTsW9RLMeH_BkM4uZN00?e=72vb52)
+        * **Timing:** 
+        * **Resumen:** 
+            * El entrevistado se dedica a la compra de productos agrícolas para su negocio de distribución. Mencionó que le resulta difícil verificar la procedencia de los productos y que valora mucho las calificaciones y comentarios de otros compradores. Encontró intuitiva la organización del catálogo, pero sugirió agregar más filtros de búsqueda y mejorar la visibilidad de la información sobre el impacto ambiental de los productos. La experiencia al publicar un comentario fue positiva, aunque recomendó simplificar el proceso.
