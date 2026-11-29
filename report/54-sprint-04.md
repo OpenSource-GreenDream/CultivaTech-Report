@@ -303,3 +303,26 @@ Para cada segmento objetivo se definieron los elementos a incluir en la sesión 
         * **Timing:**
         * **Resumen:**
             * El entrevistado se dedica a la compra de productos agrícolas para su negocio de distribución. Mencionó que le resulta difícil verificar la procedencia de los productos y que valora mucho las calificaciones y comentarios de otros compradores. Encontró intuitiva la organización del catálogo, pero sugirió agregar más filtros de búsqueda y mejorar la visibilidad de la información sobre el impacto ambiental de los productos. La experiencia al publicar un comentario fue positiva, aunque recomendó simplificar el proceso.
+
+
+## 5.4. Video About-the-Product
+
+El equipo GreenDream desarrolló el Video About-the-Product con el propósito de presentar CultivaTech, una plataforma web de agricultura inteligente que integra dispositivos IoT y herramientas de análisis de datos para facilitar la gestión de cultivos.
+
+El video está dirigido principalmente a pequeños y medianos agricultores, así como a los visitantes de la Landing Page interesados en conocer la propuesta de valor y las principales funcionalidades de la solución.
+
+**Figura 1. Video About-the-Product de CultivaTech.**
+
+<img src="assets/chapter-05/s4-figura1.png" width="700">
+
+**Nota.** Elaboración propia del equipo GreenDream.
+
+**URL de Microsoft Stream:**
+
+https://sl1nk.com/zha0gqi
+
+**URL de YouTube:**
+
+https://youtu.be/nFCuss6RHkA
+
+**Timing:** 00:01:49 (1 minuto y 49 segundos).
