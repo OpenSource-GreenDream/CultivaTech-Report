@@ -153,4 +153,52 @@ A continuación se presentan los endpoints desarrollados durante el sprint 4, ju
 
 ## 5.2.4.7. Software Deployment Evidence for Sprint Review
 
+Durante el Sprint 4 se realizó el despliegue del Front End y Back End de CultivaTech mediante Azure Container Apps, permitiendo el acceso a la aplicación web y a los servicios de la API desde un entorno en la nube. A continuación, se presentan las evidencias del despliegue, los registros de ejecución de ambos contenedores y la validación del servicio de autenticación mediante Swagger.
+
+**Implementación completada en Microsoft Azure**
+
+![evidence](assets/chapter-05/s4-deployment01.jpeg)
+
+**Back End desplegado en Azure Container Apps**
+
+![evidence](assets/chapter-05/s4-deployment02.jpeg)
+
+**Registros de ejecución del Back End**
+
+![evidence](assets/chapter-05/s4-deployment03.jpeg)
+
+**Front End desplegado en Azure Container Apps**
+
+![evidence](assets/chapter-05/s4-deployment04.jpeg)
+
+**Registros de ejecución del Front End**
+
+![evidence](assets/chapter-05/s4-deployment05.jpeg)
+
+**Validación del endpoint de autenticación mediante Swagger**
+
+![evidence](assets/chapter-05/s4-deployment06.jpeg)
+
+La prueba de autenticación realizada mediante Swagger obtuvo una respuesta HTTP 200 OK, evidenciando la disponibilidad del servicio de autenticación en el entorno desplegado.
+
+**Enlaces de despliegue**
+
+**Front End Deployment:**
+
+https://cultivatech-frontend.salmonsand-1033f96b.mexicocentral.azurecontainerapps.io/
+
+**Back End Swagger Deployment:**
+
+https://cultivatech-backend.salmonsand-1033f96b.mexicocentral.azurecontainerapps.io/swagger-ui/index.html
+
+
 ## 5.2.4.8. Collaboration Insights during Sprint
+
+**Front End – Contributors**
+
+![Front End Contributors](assets/chapter-05/s4-collaboration01.png)
+
+
+**Back End – Contributors**
+
+![Back End Contributors](assets/chapter-05/s4-collaboration02.png)
