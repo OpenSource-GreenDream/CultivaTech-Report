@@ -202,3 +202,20 @@ https://cultivatech-backend.salmonsand-1033f96b.mexicocentral.azurecontainerapps
 **Back End – Contributors**
 
 ![Back End Contributors](assets/chapter-05/s4-collaboration02.png)
+
+## 5.3.2. Registro de Entrevistas.
+
+* **Segmento 3: Clientes B2B**
+
+    * **Entrevista 1:**
+
+        * **Nombres:** Carlos Alonso
+        * **Apellidos:** Vargas Gamarra
+        * **Edad:** 29
+        * **Distrito:** Rimac, Lima
+        * **Screenshot:**
+          ![screenshot](assets/chapter-05/53.customer-interview1.png)
+        * **Video URL:** [https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231c995_upc_edu_pe/IQDWegcI9g8gSZa-lxSRYmnIAfypTsW9RLMeH_BkM4uZN00?e=72vb52](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231c995_upc_edu_pe/IQDWegcI9g8gSZa-lxSRYmnIAfypTsW9RLMeH_BkM4uZN00?e=72vb52)
+        * **Timing:**
+        * **Resumen:**
+            * El entrevistado se dedica a la compra de productos agrícolas para su negocio de distribución. Mencionó que le resulta difícil verificar la procedencia de los productos y que valora mucho las calificaciones y comentarios de otros compradores. Encontró intuitiva la organización del catálogo, pero sugirió agregar más filtros de búsqueda y mejorar la visibilidad de la información sobre el impacto ambiental de los productos. La experiencia al publicar un comentario fue positiva, aunque recomendó simplificar el proceso.
