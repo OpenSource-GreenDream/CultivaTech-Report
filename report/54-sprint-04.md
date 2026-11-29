@@ -203,6 +203,46 @@ https://cultivatech-backend.salmonsand-1033f96b.mexicocentral.azurecontainerapps
 
 ![Back End Contributors](assets/chapter-05/s4-collaboration02.png)
 
+## 5.3. Validation Interviews.
+
+En esta sección se registran y explican las actividades de entrevistas de validación realizadas durante el proyecto. Las sesiones de validación consisten en entrevistas a usuarios de los segmentos objetivo que interactúan con la aplicación web de CultivaTech, manifestando sus observaciones y apreciaciones sobre las tareas asignadas.
+
+## 5.3.1. Diseño de Entrevistas.
+
+Para cada segmento objetivo se definieron los elementos a incluir en la sesión de validación, los cuales comprenden la aplicación web. A continuación se detallan las preguntas de introducción comunes a los tres segmentos y las preguntas de tarea correspondientes a cada uno de ellos.
+
+### Preguntas de introducción (aplicables a los tres segmentos)
+
+1. Buenos días/tardes, gracias por su tiempo. Desarrollamos CultivaTech, una web que conecta a productores agrícolas con compradores. ¿Nos autoriza a grabar la sesión con fines académicos?
+2. ¿Podría decirnos su nombre completo, su edad y el distrito donde reside?
+
+### Segmento 3: Clientes B2B
+
+**Preguntas de tarea:**
+
+1. ¿A qué se dedica y qué productos agrícolas compra para su trabajo?
+2. ¿Cómo elige a sus proveedores y qué dificultades tiene para conocer la procedencia de lo que compra?
+3. Al ver esta pantalla principal, ¿qué comprende que puede hacer aquí?
+4. ¿Cómo describiría la organización del catálogo y cómo encontró un producto?
+5. Al revisar el detalle de un field o producto, ¿qué información de procedencia, trato o impacto ambiental le resultó útil y cuál faltó?
+6. ¿De qué manera las calificaciones y comentarios de otros compradores influirían en su decisión de compra?
+7. Al publicar un comentario o calificación, ¿cómo fue la experiencia y qué mejoraría?
+8. ¿Qué filtros o formas de búsqueda necesitaría para encontrar productos más rápido?
+9. ¿Qué textos, etiquetas o botones le generaron dudas?
+10. ¿Cómo fue su experiencia al moverse entre secciones y regresar a vistas anteriores?
+11. ¿Qué elementos le darían más confianza en que la información mostrada es real y verificable?
+12. ¿Qué funcionalidad agregaría para facilitar su proceso de compra y por qué?
+
+**User flows a validar:**
+
+- Registro e inicio de sesión del cliente.
+- Exploración del catálogo y búsqueda de productos.
+- Revisión del detalle de un producto y su información de procedencia.
+- Visualización de calificaciones y comentarios de otros compradores.
+- Publicación de un comentario o calificación.
+
+\newpage
+
 ## 5.3.2. Registro de Entrevistas.
 
 * **Segmento 3: Clientes B2B**
