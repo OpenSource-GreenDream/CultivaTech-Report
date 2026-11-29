@@ -57,7 +57,50 @@ El objetivo principal de este Sprint es completar los servicios del Back End con
 
 Trello: [[https://trello.com/invite/b/68e2e3b5363e912eb6169b31/ATTI8996e7c25d0f30c436c9d391b2be57a3F8D1FA0B/product-backlog](https://trello.com/b/ihR2D0Jj)]
 
-\newpage
+## 5.2.4.4. Development Evidence for Sprint Review
+
+Registro de commits representativos del trabajo realizado durante el Sprint 4 en los repositorios de la organización.
+
+<img src="assets/chapter-05/s4-commit01.png" width="700">
+
+<img src="assets/chapter-05/s4-commit02.png" width="700">
+
+<img src="assets/chapter-05/s4-commit03.png" width="700">
+
+<img src="assets/chapter-05/s4-commit04.png" width="700">
+
+<img src="assets/chapter-05/s4-commit05.png" width="700">
+
+<img src="assets/chapter-05/s4-commit06.png" width="700">
+
+## 5.2.4.5. Execution Evidence for Sprint Review
+
+Durante el Sprint 4 se realizó la integración del Front End de CultivaTech con los servicios REST del Back End, reemplazando los datos simulados utilizados en los sprints anteriores. Asimismo, se realizó el despliegue de la aplicación web en Azure Container Apps.
+A continuación, se presentan las evidencias de ejecución de la aplicación web desplegada.
+
+- Visualización del dashboard principal del agricultor, donde se presentan los terrenos registrados, dispositivos activos, productos publicados, alertas y el gráfico de evolución de la humedad del suelo.
+
+<img src="assets/chapter-05/s4-front01.png" width="700">
+
+- Monitoreo de dispositivos y visualización de lecturas de sensores agrícolas.
+
+<img src="assets/chapter-05/s4-front02.png" width="700">
+
+- Consulta del historial de lecturas de sensores agrícolas.
+
+<img src="assets/chapter-05/s4-front03.png" width="700">
+
+- Visualización de indicadores agrícolas y análisis estadístico de las lecturas de sensores mediante el bounded context Analytics, incluyendo la media, varianza, desviación estándar y gráficos de tendencias de humedad y nutrientes del suelo.
+
+<img src="assets/chapter-05/s4-front04.png" width="700">
+
+- Visualización del catálogo de productos agrícolas del módulo Commercial. Durante la prueba de ejecución, el catálogo no presentó productos disponibles para la cuenta de cliente utilizada.
+
+<img src="assets/chapter-05/s4-front06.png" width="700">
+
+- Visualización de la interfaz de inicio de sesión de CultivaTech, que permite a los usuarios autenticarse y acceder a las funcionalidades de la plataforma según el rol asignado.
+
+<img src="assets/chapter-05/s4-front07.png" width="700">
 
 ## 5.2.4.6. Services Documentation Evidence for Sprint Review
 
@@ -109,3 +152,5 @@ A continuación se presentan los endpoints desarrollados durante el sprint 4, ju
 | PATCH    | `/api/v1/orders/{id}/status` | 200     | 400             |
 
 ## 5.2.4.7. Software Deployment Evidence for Sprint Review
+
+## 5.2.4.8. Collaboration Insights during Sprint
