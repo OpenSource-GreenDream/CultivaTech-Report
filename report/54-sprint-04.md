@@ -19,7 +19,7 @@
 
 ## 5.2.4.2. Aspect Leaders and Collaborators
 
-En este sprint, se definieron roles de liderazgo y colaboración para las diferentes áreas del proyecto.
+Durante el Sprint 4 se consolidó la integración final de los módulos de CultivaTech, con la implementación de los bounded contexts de Commercial (catálogo y pedidos) y Analytics (reportes, registros de cosecha y proyecciones) en el Back End, la compatibilidad del Front End con los servicios reales y el despliegue de la solución en Microsoft Azure. Estas implementaciones permiten a los agricultores consultar indicadores y proyecciones de cosecha, y a los clientes revisar el catálogo y realizar pedidos desde una URL pública.
 
 | Team member | Github username | IAM / Profile | Responsability | Monitoring | Stock | Notifications | Documentation |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: |:-------------:|
@@ -30,6 +30,10 @@ En este sprint, se definieron roles de liderazgo y colaboración para las difere
 | Rosangela Karen Silva Hualpa | `amazcoffee2` | - |-|-  | - |-  |       C       |
 
 ## 5.2.4.3. Sprint Backlog 4
+
+El objetivo principal de este Sprint es completar los servicios del Back End con los bounded contexts de Commercial (catálogo y pedidos) y Analytics (reportes, registros de cosecha y proyecciones), lograr la compatibilidad del Front End con los servicios reales del Back End y desplegar la solución completa en Microsoft Azure. Con ello, los agricultores pueden consultar indicadores y proyecciones de cosecha, los clientes pueden revisar el catálogo y realizar pedidos, y todos los usuarios acceden a CultivaTech desde una URL pública, sin instalaciones locales. A continuación se presenta el tablero del Sprint y la tabla de User Stories y tareas asignadas a cada integrante.
+
+<img src="assets/chapter-05/sprint04-backlog.png" alt="cap5" style="height: 500px !important; width: 700px !important;">
 
 | User Story ID | User Story Title                       | Work-item / Task ID | Task Title | Estimation (Hours) | Assigned to                      | Status |
 | :--- |:---------------------------------------| :--- | :--- |:------------------:|:---------------------------------|:-------|
@@ -51,6 +55,8 @@ En este sprint, se definieron roles de liderazgo y colaboración para las difere
 | TS13 | Despliegue en Azure Container Apps     | Task TS13.4 | Documentar evidencia de despliegue del Back End y documentación Swagger |         4          | Condor Sandoval, Jean Pierre     | Done   |
 | TS13 | Despliegue en Azure Container Apps     | Task TS13.5 | Documentar evidencia de despliegue y ejecución del Front End |         3          | Silva Hualpa, Rosangela Karen    | Done   |
 
+Trello: [[https://trello.com/invite/b/68e2e3b5363e912eb6169b31/ATTI8996e7c25d0f30c436c9d391b2be57a3F8D1FA0B/product-backlog](https://trello.com/b/ihR2D0Jj)]
+
 \newpage
 
 ## 5.2.4.6. Services Documentation Evidence for Sprint Review
@@ -58,9 +64,9 @@ En este sprint, se definieron roles de liderazgo y colaboración para las difere
 
 Durante el Sprint 4 se completaron los RESTful Web Services con los bounded contexts de Commercial y Analytics, y la documentación OpenAPI generada con springdoc quedó publicada junto con el Back End desplegado en Azure Container Apps. La documentación puede consultarse en Swagger UI, donde cada endpoint puede ejecutarse con datos de muestra.
 
-Swagger UI desplegado: https://cultivatech-backend.salmonsand-1033f96b.mexicocentral.azurecontainerapps.io/swagger-ui/index.html
+Swagger UI desplegado: [https://cultivatech-backend.salmonsand-1033f96b.mexicocentral.azurecontainerapps.io/swagger-ui/index.html]
 
-Repositorio de Web Services: https://github.com/OpenSource-GreenDream/CultivaTech-BackEnd.git
+Repositorio de Web Services: [https://github.com/OpenSource-GreenDream/CultivaTech-BackEnd.git]
 
 Seguridad de los endpoints. El Back End usa autenticación con JWT. Los endpoints POST /api/v1/authentication/sign-up, POST /api/v1/authentication/sign-in y GET /api/v1/roles son públicos, igual que Swagger UI. Los endpoints GET /api/v1/users, POST /api/v1/roles y sus variantes requieren el rol ADMIN. El resto de endpoints requiere un token válido en el encabezado Authorization: Bearer <accessToken>. En Swagger UI el token se registra con el botón Authorize.
 
@@ -83,21 +89,23 @@ A continuación se presentan los endpoints desarrollados durante el sprint 4, ju
 | GET     | `/api/v1/devices/{deviceId}/statistics` | 200     | 400             |
 | POST    | `/api/v1/harvest-records` | 201     | 400, 404        |
 | GET     | `/api/v1/fields/{fieldId}/harvest-records` | 200     | 404             |
-| POST    | `/api/v1/fields/{fieldId}/harvest-projections` | 201     | 400,404         |
+| POST    | `/api/v1/fields/{fieldId}/harvest-projections` | 201     | 400, 404        |
 | GET     | `/api/v1/fields/{fieldId}/harvest-projections` | 200     | 404             |
-| POST    | `/api/v1/fields/{fieldId}/harvest-simulations` | 200     | 400,404         |
+| POST    | `/api/v1/fields/{fieldId}/harvest-simulations` | 200     | 400, 404        |
 
 - Commercial
 
 | Method | Path | Success | Declared errors |
-|--------|---|---------|-------------|
-| GET    | `/api/v1/products` | 200     | -           |
-| GET    | `/api/v1/products/{id}` | 200     | 404         |
-| GET    | `/api/v1/products/{id}/producer` | 200     | 404         |
-| POST   | `/api/v1/products` | 201     | 400         |
-| PUT    | `/api/v1/products/{id}` | 200     | 400,404     |
-| DELETE   | `/api/v1/products/{id}` | 204     | 404         |
-| GET    | `/api/v1/orders` | 200     | -           |
-| GET   | `/api/v1/orders/{id}` | 200     | 404         |
-| POST   | `/api/v1/orders` | 201     | 400,404         |
-| PATCH    | `/api/v1/orders/{id}/status` | 200     | 400         |
+|--------|---|---------|-----------------|
+| GET    | `/api/v1/products` | 200     | -               |
+| GET    | `/api/v1/products/{id}` | 200     | 404             |
+| GET    | `/api/v1/products/{id}/producer` | 200     | 404             |
+| POST   | `/api/v1/products` | 201     | 400             |
+| PUT    | `/api/v1/products/{id}` | 200     | 400, 404        |
+| DELETE   | `/api/v1/products/{id}` | 204     | 404             |
+| GET    | `/api/v1/orders` | 200     | -               |
+| GET   | `/api/v1/orders/{id}` | 200     | 404             |
+| POST   | `/api/v1/orders` | 201     | 400, 404        |
+| PATCH    | `/api/v1/orders/{id}/status` | 200     | 400             |
+
+## 5.2.4.7. Software Deployment Evidence for Sprint Review
