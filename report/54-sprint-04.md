@@ -33,7 +33,7 @@ Durante el Sprint 4 se consolidó la integración final de los módulos de Culti
 
 El objetivo principal de este Sprint es completar los servicios del Back End con los bounded contexts de Commercial (catálogo y pedidos) y Analytics (reportes, registros de cosecha y proyecciones), lograr la compatibilidad del Front End con los servicios reales del Back End y desplegar la solución completa en Microsoft Azure. Con ello, los agricultores pueden consultar indicadores y proyecciones de cosecha, los clientes pueden revisar el catálogo y realizar pedidos, y todos los usuarios acceden a CultivaTech desde una URL pública, sin instalaciones locales. A continuación se presenta el tablero del Sprint y la tabla de User Stories y tareas asignadas a cada integrante.
 
-![screenshot](assets/chapter-05/sprint04-backlog.png)
+![screenshot](assets/chapter-05/sprint04-backlog.png){width=600px}
 
 | User Story ID | User Story Title                       | Work-item / Task ID | Task Title | Estimation (Hours) | Assigned to                      | Status |
 | :--- |:---------------------------------------| :--- | :--- |:------------------:|:---------------------------------|:-------|
@@ -55,52 +55,53 @@ El objetivo principal de este Sprint es completar los servicios del Back End con
 | TS13 | Despliegue en Azure Container Apps     | Task TS13.4 | Documentar evidencia de despliegue del Back End y documentación Swagger |         4          | Condor Sandoval, Jean Pierre     | Done   |
 | TS13 | Despliegue en Azure Container Apps     | Task TS13.5 | Documentar evidencia de despliegue y ejecución del Front End |         3          | Silva Hualpa, Rosangela Karen    | Done   |
 
-Trello: [[https://trello.com/invite/b/68e2e3b5363e912eb6169b31/ATTI8996e7c25d0f30c436c9d391b2be57a3F8D1FA0B/product-backlog](https://trello.com/b/ihR2D0Jj)]
+Trello: [https://trello.com/invite/b/68e2e3b5363e912eb6169b31/ATTI8996e7c25d0f30c436c9d391b2be57a3F8D1FA0B/product-backlog](https://trello.com/b/ihR2D0Jj)
 
 ## 5.2.4.4. Development Evidence for Sprint Review
 
 Registro de commits representativos del trabajo realizado durante el Sprint 4 en los repositorios de la organización.
 
-<img src="assets/chapter-05/s4-commit01.png" width="700">
+![evidence](assets/chapter-05/s4-commit01.png){width=600px}
 
-<img src="assets/chapter-05/s4-commit02.png" width="700">
+![evidence](assets/chapter-05/s4-commit02.png){width=600px}
 
-<img src="assets/chapter-05/s4-commit03.png" width="700">
+![evidence](assets/chapter-05/s4-commit03.png){width=600px}
 
-<img src="assets/chapter-05/s4-commit04.png" width="700">
+![evidence](assets/chapter-05/s4-commit04.png){width=600px}
 
-<img src="assets/chapter-05/s4-commit05.png" width="700">
+![evidence](assets/chapter-05/s4-commit05.png){width=600px}
 
-<img src="assets/chapter-05/s4-commit06.png" width="700">
+![evidence](assets/chapter-05/s4-commit06.png){width=600px}
 
 ## 5.2.4.5. Execution Evidence for Sprint Review
 
 Durante el Sprint 4 se realizó la integración del Front End de CultivaTech con los servicios REST del Back End, reemplazando los datos simulados utilizados en los sprints anteriores. Asimismo, se realizó el despliegue de la aplicación web en Azure Container Apps.
+
 A continuación, se presentan las evidencias de ejecución de la aplicación web desplegada.
 
 - Visualización del dashboard principal del agricultor, donde se presentan los terrenos registrados, dispositivos activos, productos publicados, alertas y el gráfico de evolución de la humedad del suelo.
 
-<img src="assets/chapter-05/s4-front01.png" width="700">
+![evidence](assets/chapter-05/s4-front01.png){width=600px}
 
 - Monitoreo de dispositivos y visualización de lecturas de sensores agrícolas.
 
-<img src="assets/chapter-05/s4-front02.png" width="700">
+![evidence](assets/chapter-05/s4-front02.png){width=600px}
 
 - Consulta del historial de lecturas de sensores agrícolas.
 
-<img src="assets/chapter-05/s4-front03.png" width="700">
+![evidence](assets/chapter-05/s4-front03.png){width=600px}
 
 - Visualización de indicadores agrícolas y análisis estadístico de las lecturas de sensores mediante el bounded context Analytics, incluyendo la media, varianza, desviación estándar y gráficos de tendencias de humedad y nutrientes del suelo.
 
-<img src="assets/chapter-05/s4-front04.png" width="700">
+![evidence](assets/chapter-05/s4-front04.png){width=600px}
 
 - Visualización del catálogo de productos agrícolas del módulo Commercial. Durante la prueba de ejecución, el catálogo no presentó productos disponibles para la cuenta de cliente utilizada.
 
-<img src="assets/chapter-05/s4-front06.png" width="700">
+![evidence](assets/chapter-05/s4-front06.png){width=600px}
 
 - Visualización de la interfaz de inicio de sesión de CultivaTech, que permite a los usuarios autenticarse y acceder a las funcionalidades de la plataforma según el rol asignado.
 
-<img src="assets/chapter-05/s4-front07.png" width="700">
+![evidence](assets/chapter-05/s4-front07.png){width=600px}
 
 ## 5.2.4.6. Services Documentation Evidence for Sprint Review
 
@@ -157,27 +158,27 @@ Durante el Sprint 4 se realizó el despliegue del Front End y Back End de Cultiv
 
 **Implementación completada en Microsoft Azure**
 
-![evidence](assets/chapter-05/s4-deployment01.jpeg)
+![evidence](assets/chapter-05/s4-deployment01.jpeg){width=600px}
 
 **Back End desplegado en Azure Container Apps**
 
-![evidence](assets/chapter-05/s4-deployment02.jpeg)
+![evidence](assets/chapter-05/s4-deployment02.jpeg){width=600px}
 
 **Registros de ejecución del Back End**
 
-![evidence](assets/chapter-05/s4-deployment03.jpeg)
+![evidence](assets/chapter-05/s4-deployment03.jpeg){width=600px}
 
 **Front End desplegado en Azure Container Apps**
 
-![evidence](assets/chapter-05/s4-deployment04.jpeg)
+![evidence](assets/chapter-05/s4-deployment04.jpeg){width=600px}
 
 **Registros de ejecución del Front End**
 
-![evidence](assets/chapter-05/s4-deployment05.jpeg)
+![evidence](assets/chapter-05/s4-deployment05.jpeg){width=600px}
 
 **Validación del endpoint de autenticación mediante Swagger**
 
-![evidence](assets/chapter-05/s4-deployment06.jpeg)
+![evidence](assets/chapter-05/s4-deployment06.jpeg){width=600px}
 
 La prueba de autenticación realizada mediante Swagger obtuvo una respuesta HTTP 200 OK, evidenciando la disponibilidad del servicio de autenticación en el entorno desplegado.
 
@@ -196,12 +197,12 @@ https://cultivatech-backend.salmonsand-1033f96b.mexicocentral.azurecontainerapps
 
 **Front End – Contributors**
 
-![Front End Contributors](assets/chapter-05/s4-collaboration01.png)
+![Front End Contributors](assets/chapter-05/s4-collaboration01.png){width=600px}
 
 
 **Back End – Contributors**
 
-![Back End Contributors](assets/chapter-05/s4-collaboration02.png)
+![Back End Contributors](assets/chapter-05/s4-collaboration02.png){width=600px}
 
 ## 5.3. Validation Interviews.
 
@@ -282,12 +283,34 @@ Para cada segmento objetivo se definieron los elementos a incluir en la sesión 
         * **Edad:** 20
         * **Distrito:** Miraflores, Lima
         * **Screenshot:**
-          ![screenshot](assets/chapter-05/53.customer-interview1-1.png)
+          ![screenshot](assets/chapter-05/53.customer-interview1-1.png){width=600px}
         * **Video URL:** [https://upcedupe-my.sharepoint.com/:f:/g/personal/u202418405_upc_edu_pe/IgAE1h9M3LtJS5Gcd5CuAFUZATo9czMERWTdpNH0-yM6KGM?tdid=5ba91765-c696-4a5c-92c8-20f8691c585d](https://upcedupe-my.sharepoint.com/:f:/g/personal/u202418405_upc_edu_pe/IgAE1h9M3LtJS5Gcd5CuAFUZATo9czMERWTdpNH0-yM6KGM?tdid=5ba91765-c696-4a5c-92c8-20f8691c585d)
-        * **Timing:**
         * **Resumen:**
             * El entrevistado se dedica a los frutales y cultivos de campaña, que requieren bastante inversión de agua y abono. Hoy controla el estado de su terreno por experiencia, tocando la tierra para evaluar la humedad y observando las hojas, ya que enviar muestras al laboratorio le resulta costoso, por lo que suele notar los problemas cuando la planta ya se está perdiendo. Comprendió la pantalla principal como un espacio para controlar dispositivos, registros de cultivos y alertas recientes. Consideró claros el inicio de sesión, el registro del perfil y del lote, la interpretación de los valores de humedad y temperatura, la configuración de umbrales, las notificaciones y los indicadores de cosecha, y destacó la opción de cambiar el idioma a español. En el registro de insumos le pareció completo y sencillo el formulario, y solo tuvo una duda inicial con el campo de la URL de la imagen, que resolvió gracias al ejemplo mostrado. Valoró la navegación mediante el menú lateral, así como los ejemplos y mensajes de ayuda, y manifestó que usaría la aplicación. No consideró que hiciera falta algo adicional para confiar en los datos de los sensores, y como mejora propuso ver el estado de sus cultivos en tiempo real, por ejemplo con actualizaciones cada hora.
+    
+    * **Entrevista 2:**
 
+        * **Nombres:** Gonzalo
+        * **Apellidos:** Quintanilla
+        * **Edad:** 21
+        * **Distrito:** San Juan de Miraflores, Lima
+        * **Screenshot:** 
+          ![screenshot](assets/chapter-05/validation0102.png){width=600px}
+        * **Video URL:** [https://upcedupe-my.sharepoint.com/:v:/g/personal/u202318612_upc_edu_pe/IQCpp2p_UJusQo2XfU2TcSKbAYPyAdHUTzVyDfsMXPAINOQ](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202318612_upc_edu_pe/IQCpp2p_UJusQo2XfU2TcSKbAYPyAdHUTzVyDfsMXPAINOQ)
+        * **Resumen**
+          * Durante la entrevista de validación, se contactó con Gonzalo Quintanilla para evaluar el diseño, la usabilidad y las funcionalidades de la aplicación web CultivaTech. El entrevistado identificó como oportunidad de mejora la falta de un canal de comunicación directa con los agricultores, debido a que la interacción comercial depende únicamente del número de contacto proporcionado. Asimismo, destacó positivamente los gráficos generados a partir de las lecturas de dispositivos IoT, por facilitar la interpretación de los datos y el monitoreo de los campos de cultivo. En conclusión, la entrevista permitió identificar fortalezas de la plataforma y oportunidades de mejora en la experiencia del usuario.
+    
+* **Segmento 2: Proveedores**
+
+        * **Nombres:** Javier
+        * **Apellidos:** Nuñez
+        * **Edad:** 24
+        * **Distrito:** San Martin, Lima
+        * **Screenshot:** 
+          ![screenshot](assets/chapter-05/interview0201.png){width=600px}
+        * **Video URL:** [https://upcedupe-my.sharepoint.com/:v:/g/personal/u202318612_upc_edu_pe/IQBw-044OVzCS5wvs-ptALx6Ac4409ongqtqowHZXhUm9NQ](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202318612_upc_edu_pe/IQBw-044OVzCS5wvs-ptALx6Ac4409ongqtqowHZXhUm9NQ)
+        * **Resumen**
+          * Durante la entrevista de validación, se contactó con Gonzalo Quintanilla para evaluar el diseño, la usabilidad y las funcionalidades de la aplicación web CultivaTech. El entrevistado identificó como oportunidad de mejora la falta de un canal de comunicación directa con los agricultores, debido a que la interacción comercial depende únicamente del número de contacto proporcionado. Asimismo, destacó positivamente los gráficos generados a partir de las lecturas de dispositivos IoT, por facilitar la interpretación de los datos y el monitoreo de los campos de cultivo. En conclusión, la entrevista permitió identificar fortalezas de la plataforma y oportunidades de mejora en la experiencia del usuario.
 
 * **Segmento 3: Clientes B2B**
 
@@ -298,7 +321,7 @@ Para cada segmento objetivo se definieron los elementos a incluir en la sesión 
         * **Edad:** 29
         * **Distrito:** Rimac, Lima
         * **Screenshot:**
-          ![screenshot](assets/chapter-05/53.customer-interview1.png)
+          ![screenshot](assets/chapter-05/53.customer-interview1.png){width=600px}
         * **Video URL:** [https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231c995_upc_edu_pe/IQDWegcI9g8gSZa-lxSRYmnIAfypTsW9RLMeH_BkM4uZN00?e=72vb52](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231c995_upc_edu_pe/IQDWegcI9g8gSZa-lxSRYmnIAfypTsW9RLMeH_BkM4uZN00?e=72vb52)
         * **Timing:**
         * **Resumen:**
@@ -313,7 +336,7 @@ El video está dirigido principalmente a pequeños y medianos agricultores, así
 
 **Figura 1. Video About-the-Product de CultivaTech.**
 
-<img src="assets/chapter-05/s4-figura1.png" width="700">
+![AboutTheProduct](assets/chapter-05/s4-figura1.png){width=600px}
 
 **Nota.** Elaboración propia del equipo GreenDream.
 
