@@ -302,6 +302,8 @@ Para cada segmento objetivo se definieron los elementos a incluir en la sesión 
     
 * **Segmento 2: Proveedores**
 
+    * **Entrevista 1:**
+
         * **Nombres:** Javier
         * **Apellidos:** Nuñez
         * **Edad:** 24
