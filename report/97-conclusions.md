@@ -45,6 +45,11 @@ en la organización de los bounded contexts. Asimismo, se utilizaron patrones co
 Request, Response-Resource, Assembler y Store, buscando mantener una separación clara de 
 responsabilidades y facilitar la futura integración con los servicios reales del Back End.
 
+- Se completaron los US y TS entregados en el sprint 1. Asimismo, se hizo un traslado
+de la aplicacion a un nuevo proveedor más estable: Azure, usando recursos como "Azure for Student".
+Finalmente, se valido el trabajo con el segmento seleccionado, de esa manera comprobamos
+su validez dentro del mercado.
+
 ## Recomendaciones
 
 - Completar la integración con el Back End real: En el siguiente 
@@ -65,3 +70,8 @@ las tareas pendientes del Front End antes de incorporar nuevas
 funcionalidades, con el objetivo de alcanzar una versión más estable
 y consistente de la aplicación. El Sprint 2 deja explícitamente 
 identificada esta deuda técnica para el Sprint 3.
+
+- Dentro de las validaciones obtenidas, aunque positivas, se hicieron
+observaciones de mejora para la aplicación y como esta, aunque cumple
+la necesidad, puede desarrollarse a mayor escala abarcando una cantidad
+mayor de boundeds.
