@@ -336,11 +336,7 @@ El equipo GreenDream desarrolló el Video About-the-Product con el propósito de
 
 El video está dirigido principalmente a pequeños y medianos agricultores, así como a los visitantes de la Landing Page interesados en conocer la propuesta de valor y las principales funcionalidades de la solución.
 
-**Figura 1. Video About-the-Product de CultivaTech.**
-
 ![AboutTheProduct](assets/chapter-05/s4-figura1.png){width=600px}
-
-**Nota.** Elaboración propia del equipo GreenDream.
 
 **URL de Microsoft Stream:**
 
@@ -351,3 +347,15 @@ https://sl1nk.com/zha0gqi
 https://youtu.be/nFCuss6RHkA
 
 **Timing:** 00:01:49 (1 minuto y 49 segundos).
+
+## 5.5 About The Team
+
+El Equipo GreenDream desarrollo el video About The Team con la finalidad de documentar la experiencia durante el desarrollo, destancando la participacion de sus miembros junto a retos a los que se enfrentaron durante el desarrollo del trabajo.
+
+**URL de Microsoft Stream:**
+
+[https://upcedupe-my.sharepoint.com/:v:/g/personal/u202318612_upc_edu_pe/IQA2sKabGgOOTaJS2WmPN6QfAfVHD_qdfCLTIj-2bZ_SI10?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=JuhgUX](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202318612_upc_edu_pe/IQA2sKabGgOOTaJS2WmPN6QfAfVHD_qdfCLTIj-2bZ_SI10?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=JuhgUX)
+
+**URL de YouTube:**
+
+[https://youtu.be/8MVdQ_KMQMM](https://youtu.be/8MVdQ_KMQMM)
