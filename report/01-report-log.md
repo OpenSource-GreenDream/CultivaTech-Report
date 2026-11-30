@@ -16,6 +16,7 @@
 | 1.0.0   | 19/08/2026 | Retuerto Rodriguez, Jorge Manuel | Cierre de informe para entrega tv1                    |
 | 2.0.0   | 08/10/2026  | Retuerto Rodriguez, Jorge Manuel | Registro de Sprint 2 y cierre de tb1                  |
 | 3.0.0   | 14/11/2026  | Retuerto Rodriguez, Jorge Manuel | Registro de Sprint 3 y cierre de av2                  |
+| 4.0.0 | 29/11/2026 | Retuerto Rodriguez, Jorge Manuel | Registro de Sprint 4 y cierre de trabajo |
 
 \newpage
 
